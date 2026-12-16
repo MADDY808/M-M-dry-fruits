@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>M&amp;M Dryfruits &amp; Seeds — Nature's Goodness, In Every Bite</title>
+  <meta name="description" content="M&M Dryfruits & Seeds: Heritage quality dry fruits, premium nuts, dehydrated vegetables, and nutrient-rich seeds crafted for pure nutrition.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Anchor for returning to Home without replaying the 9s intro video -->
+  <span id="skip" aria-hidden="true"></span>
+
+  <!-- Pure CSS Skip Intro Toggle (must precede .intro-splash) -->
+  <input type="checkbox" id="skip-intro" class="skip-intro-toggle" aria-label="Skip intro video">
+
+  <!-- =======================================================================
+       PRE-HOME INTRO VIDEO SPLASH SCREEN (9-Second Brand Reveal, Pure CSS)
+       ======================================================================= -->
+  <div class="intro-splash" role="dialog" aria-label="M&M Dryfruits & Seeds Intro Video">
+    <video class="intro-video" autoplay muted playsinline preload="auto">
+      <source src="assets/videos/intro.mp4" type="video/mp4">
+    </video>
+    <div class="intro-overlay-bar">
+      <span class="intro-brand-note">M&amp;M Dryfruits &amp; Seeds &bull; Nature's Goodness, In Every Bite</span>
+      <label for="skip-intro" class="skip-intro-btn">Skip Intro &rarr;</label>
+    </div>
+  </div>
+
+  <!-- =======================================================================
+       STICKY HEADER & NAVIGATION
+       ======================================================================= -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html#skip" class="brand-logo">
+        <span class="brand-crest" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="32" height="32" fill="none">
+            <path d="M8 46L14 20L26 32L32 14L38 32L50 20L56 46H8Z" stroke="#E5C16C" stroke-width="3.2" stroke-linejoin="round" fill="rgba(229,193,108,0.18)"/>
+            <rect x="10" y="48" width="44" height="6" rx="3" fill="#E5C16C"/>
+            <circle cx="32" cy="11" r="3.5" fill="#E5C16C"/>
+            <circle cx="13" cy="17" r="2.8" fill="#E5C16C"/>
+            <circle cx="51" cy="17" r="2.8" fill="#E5C16C"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">M&amp;M</span>
+          <span class="brand-sub">Dryfruits &amp; Seeds</span>
+        </span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-toggle-label">Menu &#9776;</label>
+
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="index.html#skip" class="active">Home</a>
+        <a href="#legacy">Legacy</a>
+        <a href="#categories">Collections</a>
+        <a href="#packaging">Packaging</a>
+        <a href="offers.html" class="nav-offer-pill">&#9733; Offers</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- =====================================================================
+         HERO SECTION (Attractive First View)
+         ===================================================================== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badge">
+            <span>&#10022; Royal Grade Harvest</span>
+            <span>&bull;</span>
+            <span>100% Natural</span>
+          </div>
+          <h1 class="hero-title">
+            Pure Harvest.<br><span>Timeless Royalty</span> in Every Pack.
+          </h1>
+          <p class="hero-tagline">&ldquo;Nature's Goodness, In Every Bite.&rdquo;</p>
+          <p class="hero-desc">
+            Welcome to <strong>M&amp;M Dryfruits &amp; Seeds</strong> &mdash; where generations of careful orchard sourcing,
+            sun-kissed purity, and airtight freshness come together to nourish every family table.
+          </p>
+          <div class="hero-actions">
+            <a href="#categories" class="btn btn-gold">Explore 4 Collections &rarr;</a>
+            <a href="offers.html" class="btn btn-outline-light">&#127873; View Special Offers</a>
+          </div>
+          <div class="hero-highlights">
+            <div class="hero-stat">
+              <strong>4 Categories</strong>
+              <span>Fruits, Nuts, Veggies &amp; Seeds</span>
+            </div>
+            <div class="hero-stat">
+              <strong>100% Pure</strong>
+              <span>Zero Artificial Preservatives</span>
+            </div>
+            <div class="hero-stat">
+              <strong>Triple-Sealed</strong>
+              <span>Freshness Locked Pouches</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-showcase-card">
+          <img src="assets/images/packages/dried-figs.png" alt="M&M Dryfruits & Seeds Premium Dried Figs Anjeer Pouch">
+          <p class="hero-showcase-caption">Signature Forest-Green &amp; Gold Packaging</p>
+          <p class="hero-showcase-sub">Crafted to preserve natural aroma, crunch &amp; nutrition</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         COMPANY DETAILS & LEGACY SECTION
+         ===================================================================== -->
+    <section id="legacy" class="section-pad legacy-section">
+      <div class="container legacy-grid">
+        <div class="legacy-story">
+          <span class="eyebrow">Our Heritage &amp; Promise</span>
+          <h2>A Legacy Built on Honesty, Purity &amp; Handpicked Excellence</h2>
+          <p>
+            Born from a deep family passion for wholesome living, <strong>M&amp;M Dryfruits &amp; Seeds</strong> began
+            with a single guiding promise: never compromise on the natural taste, origin, or nutritional richness
+            of what we bring to your home.
+          </p>
+          <p>
+            Every harvest is sourced directly from trusted farms and orchards across Kashmir, California, Afghanistan,
+            and fertile Indian spice belts. Each batch undergoes multi-stage hand sorting, gentle sun or low-heat
+            dehydration, and hygienic sealing so you receive only royal-grade produce.
+          </p>
+          <blockquote class="legacy-quote">
+            &ldquo;When nature gives us its finest harvest, our duty is simply to protect its purity until it reaches your hands.&rdquo;
+          </blockquote>
+          <a href="#categories" class="btn btn-outline-dark">Discover Our Products &rarr;</a>
+        </div>
+
+        <div class="legacy-pillars">
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2L15 8l6 .9-4.5 4.3 1.1 6.3L12 16.5 6.4 19.5l1.1-6.3L3 8.9 9 8l3-6z"/>
+              </svg>
+            </div>
+            <h3>Royal Grade Selection</h3>
+            <p>Only plump, uniform, top-tier harvests earn the M&amp;M crown seal on our pouches.</p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <h3>100% Natural &amp; Safe</h3>
+            <p>No synthetic colors, no chemical gloss, and zero artificial preservatives &mdash; pure earth-grown goodness.</p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M8 12l2.5 2.5L16 9"/>
+              </svg>
+            </div>
+            <h3>Farm-Direct Sourcing</h3>
+            <p>Long-standing relationships with growers ensure peak-season freshness and fair craftsmanship.</p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="4" y="5" width="16" height="15" rx="3"/>
+                <path d="M4 10h16"/>
+              </svg>
+            </div>
+            <h3>Airtight Hygiene</h3>
+            <p>Packed in moisture-barrier resealable pouches so the last bite stays as crisp as the first.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         4 PRODUCT CATEGORIES + OFFERS ICON NEARBY
+         ===================================================================== -->
+    <section id="categories" class="section-pad categories-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Explore M&amp;M Collections</span>
+          <h2 class="section-title">Four Signature Product Categories</h2>
+          <p class="section-subtitle">
+            Click any category below to browse our full product range &mdash; then click any product card to flip and inspect price, pack sizes, packaging &amp; health benefits.
+          </p>
+        </div>
+
+        <div class="categories-grid">
+          <!-- 1. Dry Fruits -->
+          <a href="dry-fruits.html" class="category-card">
+            <div class="category-img-wrap">
+              <img src="assets/images/categories/dry-fruits.jpg" alt="M&M Dry Fruits collection: Figs, Raisins, Dates and Apricots">
+              <span class="category-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 3c4 0 7 3.5 7 8 0 5-3.2 9-7 10-3.8-1-7-5-7-10 0-4.5 3-8 7-8z"/>
+                  <path d="M12 3c1-1.5 3-2 4-1"/>
+                </svg>
+              </span>
+            </div>
+            <div class="category-body">
+              <h3>Dry Fruits</h3>
+              <p>Sun-ripened Dried Figs (Anjeer), Golden &amp; Black Raisins, Medjool Dates, Apricots &amp; Cranberries.</p>
+              <span class="category-cta">View Dry Fruits &rarr;</span>
+            </div>
+          </a>
+
+          <!-- 2. Nuts -->
+          <a href="nuts.html" class="category-card">
+            <div class="category-img-wrap">
+              <img src="assets/images/categories/nuts.jpg" alt="M&M Nuts collection: Almonds, Cashews, Walnuts and Pistachios">
+              <span class="category-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 3c4.5 3 6.5 7.5 5 12-1 3-3 5-5 6-2-1-4-3-5-6-1.5-4.5.5-9 5-12z"/>
+                  <path d="M12 6v12"/>
+                </svg>
+              </span>
+            </div>
+            <div class="category-body">
+              <h3>Nuts</h3>
+              <p>Crunchy California Almonds, W180 Whole Cashews, Kashmiri Walnuts, Roasted Pistachios &amp; Hazelnuts.</p>
+              <span class="category-cta">View Nuts &rarr;</span>
+            </div>
+          </a>
+
+          <!-- 3. Dry Vegetables -->
+          <a href="dry-vegetables.html" class="category-card">
+            <div class="category-img-wrap">
+              <img src="assets/images/categories/dry-vegetables.png" alt="M&M Dry Vegetables collection: Sun-Dried Tomatoes, Mushrooms, Kasuri Methi">
+              <span class="category-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 19c8 0 14-6 14-14-8 0-14 6-14 14z"/>
+                  <path d="M5 19l8-8"/>
+                </svg>
+              </span>
+            </div>
+            <div class="category-body">
+              <h3>Dry Vegetables</h3>
+              <p>Aromatic Sun-Dried Tomatoes, Shiitake Mushrooms, Kasuri Methi, Dried Onions, Bell Peppers &amp; Spinach.</p>
+              <span class="category-cta">View Dry Vegetables &rarr;</span>
+            </div>
+          </a>
+
+          <!-- 4. Seeds -->
+          <a href="seeds.html" class="category-card">
+            <div class="category-img-wrap">
+              <img src="assets/images/categories/seeds.png" alt="M&M Seeds collection: Chia, Pumpkin, Sunflower, Flax and Sesame Seeds">
+              <span class="category-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                  <ellipse cx="9" cy="10" rx="3" ry="5" transform="rotate(-25 9 10)"/>
+                  <ellipse cx="15.5" cy="14.5" rx="3" ry="5" transform="rotate(20 15.5 14.5)"/>
+                </svg>
+              </span>
+            </div>
+            <div class="category-body">
+              <h3>Seeds</h3>
+              <p>Nutrient-dense Chia Seeds, Pumpkin Pepitas, Sunflower Kernels, Roasted Flax, Watermelon &amp; Sesame Seeds.</p>
+              <span class="category-cta">View Seeds &rarr;</span>
+            </div>
+          </a>
+        </div>
+
+        <!-- OFFERS ICON & SHOWCASE BANNER RIGHT NEAR THE 4 TYPES -->
+        <a href="offers.html" class="offers-spot-banner" aria-label="View Special M&M Dryfruits & Seeds Offers">
+          <div class="offers-spot-left">
+            <div class="offers-icon-orb" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/>
+                <circle cx="7" cy="7" r="1.5" fill="currentColor"/>
+              </svg>
+            </div>
+            <div>
+              <span class="offers-spot-tag">Special Offers &bull; Save Up To 30%</span>
+              <h3>Royal Festive Combos &amp; Value Deals</h3>
+              <p>Explore bundle discounts, Buy 2 Get 1 Free seed packs, and welcome promo codes (Use <strong>MMFESTIVE25</strong>).</p>
+            </div>
+          </div>
+          <div class="offers-spot-right">
+            <span class="btn btn-gold">Explore All Offers &rarr;</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         PRODUCT PACKAGING SHOWCASE
+         ===================================================================== -->
+    <section id="packaging" class="section-pad packaging-section">
+      <div class="container packaging-grid">
+        <div class="packaging-gallery">
+          <div class="pack-sample">
+            <img src="assets/images/packages/dried-figs.png" alt="M&M Dried Figs Stand-up Pouch">
+            <span>Dried Figs (Anjeer) &bull; 250g</span>
+          </div>
+          <div class="pack-sample">
+            <img src="assets/images/packages/california-almonds.png" alt="M&M California Almonds Stand-up Pouch">
+            <span>California Almonds &bull; 250g</span>
+          </div>
+          <div class="pack-sample">
+            <img src="assets/images/packages/chia-seeds.png" alt="M&M Organic Chia Seeds Stand-up Pouch">
+            <span>Organic Chia Seeds &bull; 250g</span>
+          </div>
+          <div class="pack-sample">
+            <img src="assets/images/packages/sun-dried-tomatoes.png" alt="M&M Sun-Dried Tomatoes Stand-up Pouch">
+            <span>Sun-Dried Tomatoes &bull; 150g</span>
+          </div>
+        </div>
+
+        <div>
+          <span class="eyebrow">Signature Packaging</span>
+          <h2 class="section-title">Designed to Lock In Orchard Freshness</h2>
+          <p class="section-subtitle">
+            Every M&amp;M pouch combines royal visual craftsmanship with multi-layer food-grade protection so flavor, crunch, and nutrients remain intact.
+          </p>
+
+          <div class="pack-features">
+            <div class="pack-feature-item">
+              <span class="pack-feature-badge">01</span>
+              <div>
+                <h4>Resealable Matte Stand-Up Pouches</h4>
+                <p>Built-in airtight zip-lock closure keeps moisture out even after opening.</p>
+              </div>
+            </div>
+            <div class="pack-feature-item">
+              <span class="pack-feature-badge">02</span>
+              <div>
+                <h4>Flexible Pack Sizes (150g to 1kg &amp; Gift Boxes)</h4>
+                <p>Convenient everyday snack packs alongside generous family and festive combo packs.</p>
+              </div>
+            </div>
+            <div class="pack-feature-item">
+              <span class="pack-feature-badge">03</span>
+              <div>
+                <h4>Hygienic &amp; Tamper-Evident Sealing</h4>
+                <p>Heat-sealed top edge with clear net weight, nutrition promise, and storage guidance.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =======================================================================
+       FOOTER & CONTACT DETAILS
+       ======================================================================= -->
+  <footer id="contact" class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>M&amp;M Dryfruits &amp; Seeds</h4>
+          <p>
+            <strong>Nature's Goodness, In Every Bite.</strong><br>
+            Bringing royal-grade dry fruits, nuts, dehydrated vegetables, and super seeds straight from trusted orchards to your home.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Our 4 Collections</h4>
+          <ul>
+            <li><a href="dry-fruits.html">Dry Fruits (Figs, Raisins, Dates)</a></li>
+            <li><a href="nuts.html">Nuts (Almonds, Cashews, Walnuts)</a></li>
+            <li><a href="dry-vegetables.html">Dry Vegetables (Tomatoes, Methi)</a></li>
+            <li><a href="seeds.html">Seeds (Chia, Pumpkin, Flax)</a></li>
+            <li><a href="offers.html">&#9733; Special Offers &amp; Combos</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact Details</h4>
+          <p><strong>Address:</strong> No. 42, Royal Bazaar Heritage Plaza, Main Market Road, Chennai - 600001</p>
+          <p><strong>Phone:</strong> +91 98765 43210</p>
+          <p><strong>WhatsApp Orders:</strong> +91 98765 43211</p>
+          <p><strong>Email:</strong> care@mmdryfruits.com</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Store Hours</h4>
+          <p><strong>Monday &ndash; Saturday:</strong><br>9:00 AM &ndash; 8:30 PM</p>
+          <p><strong>Sunday:</strong><br>10:00 AM &ndash; 6:00 PM</p>
+          <p><a href="index.html">&#8635; Replay Brand Intro Video</a></p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 M&amp;M Dryfruits &amp; Seeds. All Rights Reserved.</span>
+        <span>Crafted with Pure HTML5 &amp; CSS3</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
